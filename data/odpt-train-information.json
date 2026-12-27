@@ -1,6 +1,6 @@
 {
   "source": "公共交通オープンデータセンター（ODPT）",
-  "fetchedAt": "2026-12-26T23:56:42.486751+00:00",
+  "fetchedAt": "2026-12-27T03:58:43.688457+00:00",
   "itemCount": 21,
   "items": [
     {
@@ -11,32 +11,8 @@
       "odpt:trainInformationText": {
         "ja": "平常通り運転しています。"
       },
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
-    },
-    {
-      "@id": "urn:uuid:172d684a-076b-46a7-b8a5-71ab6fa3e5ba",
-      "owl:sameAs": "odpt.TrainInformation:YokohamaMunicipal.Blue",
-      "odpt:railway": "odpt.Railway:YokohamaMunicipal.Blue",
-      "odpt:operator": "odpt.Operator:YokohamaMunicipal",
-      "odpt:trainInformationText": {
-        "en": "Normal service",
-        "ja": "平常運行"
-      },
-      "dc:date": "2026-12-27T08:56:01+09:00",
-      "dct:valid": "2026-12-27T09:01:01+09:00"
-    },
-    {
-      "@id": "urn:uuid:1b15425d-8629-4294-992a-c38dcad85dfa",
-      "owl:sameAs": "odpt.TrainInformation:YokohamaMunicipal.Green",
-      "odpt:railway": "odpt.Railway:YokohamaMunicipal.Green",
-      "odpt:operator": "odpt.Operator:YokohamaMunicipal",
-      "odpt:trainInformationText": {
-        "en": "Normal service",
-        "ja": "平常運行"
-      },
-      "dc:date": "2026-12-27T08:56:01+09:00",
-      "dct:valid": "2026-12-27T09:01:01+09:00"
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     },
     {
       "@id": "urn:uuid:b3b68f4c-a628-4011-8be3-33ac318a3e0d",
@@ -50,8 +26,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     },
     {
       "@id": "urn:uuid:aa36b89f-f177-4f67-a827-479722f1edff",
@@ -65,8 +41,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     },
     {
       "@id": "urn:uuid:0579e1f8-f8e4-4321-b4c3-9ad189013aa5",
@@ -80,8 +56,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     },
     {
       "@id": "urn:uuid:3d764209-1c13-4380-9a2d-8ec5af32ae40",
@@ -95,8 +71,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     },
     {
       "@id": "urn:uuid:547a2906-c36c-4c87-8b68-dbe45d8403db",
@@ -110,8 +86,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     },
     {
       "@id": "urn:uuid:e2a02cd8-6407-46e6-baa1-da516a8eb91c",
@@ -125,8 +101,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     },
     {
       "@id": "urn:uuid:d71a97d4-0809-44d0-8c3e-25b4e9ba329b",
@@ -140,8 +116,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     },
     {
       "@id": "urn:uuid:59121b1f-81c9-4716-8110-87b0941a99ef",
@@ -155,8 +131,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     },
     {
       "@id": "urn:uuid:624cea89-80f9-4fab-b98c-b72f2be1290d",
@@ -170,8 +146,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     },
     {
       "@id": "urn:uuid:0a95697e-e374-420d-b3c6-3058d7ddcd5a",
@@ -185,19 +161,80 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     },
     {
-      "@id": "urn:uuid:086c938e-f2f6-4e8c-a6e0-7f3c1f15d430",
-      "owl:sameAs": "odpt.TrainInformation:TamaMonorail.TamaMonorail",
-      "odpt:railway": "odpt.Railway:TamaMonorail.TamaMonorail",
-      "odpt:operator": "odpt.Operator:TamaMonorail",
+      "@id": "urn:uuid:1041362d-7c7c-4ed6-bb12-acac0f20afdd",
+      "owl:sameAs": "odpt.TrainInformation:Toei.Asakusa",
+      "odpt:railway": "odpt.Railway:Toei.Asakusa",
+      "odpt:operator": "odpt.Operator:Toei",
       "odpt:trainInformationText": {
-        "ja": "平常通り運転しております。"
+        "ja": "現在、１５分以上の遅延はありません。"
       },
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "odpt:timeOfOrigin": "2026-12-27T10:26:00+09:00",
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:da9638b3-27b9-4b70-8913-0ac1088f988a",
+      "owl:sameAs": "odpt.TrainInformation:Toei.Mita",
+      "odpt:railway": "odpt.Railway:Toei.Mita",
+      "odpt:operator": "odpt.Operator:Toei",
+      "odpt:trainInformationText": {
+        "ja": "現在、１５分以上の遅延はありません。"
+      },
+      "odpt:timeOfOrigin": "2026-12-27T07:10:00+09:00",
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:901909a7-7f50-45f3-879c-d2803e844c1f",
+      "owl:sameAs": "odpt.TrainInformation:Toei.Shinjuku",
+      "odpt:railway": "odpt.Railway:Toei.Shinjuku",
+      "odpt:operator": "odpt.Operator:Toei",
+      "odpt:trainInformationText": {
+        "ja": "現在、１５分以上の遅延はありません。"
+      },
+      "odpt:timeOfOrigin": "2026-12-24T17:34:00+09:00",
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:02afeb38-129b-42aa-a869-9e237057cade",
+      "owl:sameAs": "odpt.TrainInformation:Toei.Oedo",
+      "odpt:railway": "odpt.Railway:Toei.Oedo",
+      "odpt:operator": "odpt.Operator:Toei",
+      "odpt:trainInformationText": {
+        "ja": "現在、１５分以上の遅延はありません。"
+      },
+      "odpt:timeOfOrigin": "2026-12-24T21:39:00+09:00",
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:ab77a253-0aac-4df3-abb2-2ae0f45dd260",
+      "owl:sameAs": "odpt.TrainInformation:Toei.Arakawa",
+      "odpt:railway": "odpt.Railway:Toei.Arakawa",
+      "odpt:operator": "odpt.Operator:Toei",
+      "odpt:trainInformationText": {
+        "ja": "現在、１５分以上の遅延はありません。"
+      },
+      "odpt:timeOfOrigin": "2026-12-23T14:01:00+09:00",
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:775c54fa-449a-4831-a57c-f98a558e9765",
+      "owl:sameAs": "odpt.TrainInformation:Toei.NipporiToneri",
+      "odpt:railway": "odpt.Railway:Toei.NipporiToneri",
+      "odpt:operator": "odpt.Operator:Toei",
+      "odpt:trainInformationText": {
+        "ja": "現在、１５分以上の遅延はありません。"
+      },
+      "odpt:timeOfOrigin": "2026-12-22T15:49:00+09:00",
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     },
     {
       "@id": "urn:uuid:1c34c7fb-8de5-42e5-bd1e-ecc3ef6714fd",
@@ -212,80 +249,43 @@
         "zh-Hant": "現在正常運行。"
       },
       "odpt:timeOfOrigin": "2026-12-27T04:00:00+09:00",
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     },
     {
-      "@id": "urn:uuid:1041362d-7c7c-4ed6-bb12-acac0f20afdd",
-      "owl:sameAs": "odpt.TrainInformation:Toei.Asakusa",
-      "odpt:railway": "odpt.Railway:Toei.Asakusa",
-      "odpt:operator": "odpt.Operator:Toei",
+      "@id": "urn:uuid:172d684a-076b-46a7-b8a5-71ab6fa3e5ba",
+      "owl:sameAs": "odpt.TrainInformation:YokohamaMunicipal.Blue",
+      "odpt:railway": "odpt.Railway:YokohamaMunicipal.Blue",
+      "odpt:operator": "odpt.Operator:YokohamaMunicipal",
       "odpt:trainInformationText": {
-        "ja": "現在、１５分以上の遅延はありません。"
+        "en": "Normal service",
+        "ja": "平常運行"
       },
-      "odpt:timeOfOrigin": "2026-12-27T01:08:00+09:00",
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:01+09:00",
+      "dct:valid": "2026-12-27T13:03:01+09:00"
     },
     {
-      "@id": "urn:uuid:da9638b3-27b9-4b70-8913-0ac1088f988a",
-      "owl:sameAs": "odpt.TrainInformation:Toei.Mita",
-      "odpt:railway": "odpt.Railway:Toei.Mita",
-      "odpt:operator": "odpt.Operator:Toei",
+      "@id": "urn:uuid:1b15425d-8629-4294-992a-c38dcad85dfa",
+      "owl:sameAs": "odpt.TrainInformation:YokohamaMunicipal.Green",
+      "odpt:railway": "odpt.Railway:YokohamaMunicipal.Green",
+      "odpt:operator": "odpt.Operator:YokohamaMunicipal",
       "odpt:trainInformationText": {
-        "ja": "現在、１５分以上の遅延はありません。"
+        "en": "Normal service",
+        "ja": "平常運行"
       },
-      "odpt:timeOfOrigin": "2026-12-27T07:10:00+09:00",
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:01+09:00",
+      "dct:valid": "2026-12-27T13:03:01+09:00"
     },
     {
-      "@id": "urn:uuid:901909a7-7f50-45f3-879c-d2803e844c1f",
-      "owl:sameAs": "odpt.TrainInformation:Toei.Shinjuku",
-      "odpt:railway": "odpt.Railway:Toei.Shinjuku",
-      "odpt:operator": "odpt.Operator:Toei",
+      "@id": "urn:uuid:086c938e-f2f6-4e8c-a6e0-7f3c1f15d430",
+      "owl:sameAs": "odpt.TrainInformation:TamaMonorail.TamaMonorail",
+      "odpt:railway": "odpt.Railway:TamaMonorail.TamaMonorail",
+      "odpt:operator": "odpt.Operator:TamaMonorail",
       "odpt:trainInformationText": {
-        "ja": "現在、１５分以上の遅延はありません。"
+        "ja": "平常通り運転しております。"
       },
-      "odpt:timeOfOrigin": "2026-12-24T17:34:00+09:00",
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
-    },
-    {
-      "@id": "urn:uuid:02afeb38-129b-42aa-a869-9e237057cade",
-      "owl:sameAs": "odpt.TrainInformation:Toei.Oedo",
-      "odpt:railway": "odpt.Railway:Toei.Oedo",
-      "odpt:operator": "odpt.Operator:Toei",
-      "odpt:trainInformationText": {
-        "ja": "現在、１５分以上の遅延はありません。"
-      },
-      "odpt:timeOfOrigin": "2026-12-24T21:39:00+09:00",
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
-    },
-    {
-      "@id": "urn:uuid:ab77a253-0aac-4df3-abb2-2ae0f45dd260",
-      "owl:sameAs": "odpt.TrainInformation:Toei.Arakawa",
-      "odpt:railway": "odpt.Railway:Toei.Arakawa",
-      "odpt:operator": "odpt.Operator:Toei",
-      "odpt:trainInformationText": {
-        "ja": "現在、１５分以上の遅延はありません。"
-      },
-      "odpt:timeOfOrigin": "2026-12-23T14:01:00+09:00",
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
-    },
-    {
-      "@id": "urn:uuid:775c54fa-449a-4831-a57c-f98a558e9765",
-      "owl:sameAs": "odpt.TrainInformation:Toei.NipporiToneri",
-      "odpt:railway": "odpt.Railway:Toei.NipporiToneri",
-      "odpt:operator": "odpt.Operator:Toei",
-      "odpt:trainInformationText": {
-        "ja": "現在、１５分以上の遅延はありません。"
-      },
-      "odpt:timeOfOrigin": "2026-12-22T15:49:00+09:00",
-      "dc:date": "2026-12-27T08:56:00+09:00",
-      "dct:valid": "2026-12-27T09:01:00+09:00"
+      "dc:date": "2026-12-27T12:58:00+09:00",
+      "dct:valid": "2026-12-27T13:03:00+09:00"
     }
   ]
 }
